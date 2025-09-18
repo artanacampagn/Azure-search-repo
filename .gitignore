@@ -1,5 +1,7 @@
 # added
 *.env
+*.gitignore
+old_requirements.txt
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
